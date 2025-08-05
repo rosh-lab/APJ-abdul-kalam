@@ -1,0 +1,41 @@
+body
+{
+    background: linear-gradient( 129deg,orange,white, green);
+    font-size: 38px;
+    background-attachment: scroll;
+}
+h1
+{
+    text-align: center;
+    text-decoration: 3px wavy black underline;
+    font-size: 100px;
+    letter-spacing: 3px;
+    text-indent: 30px;
+    text-shadow: 3px 4px 6px green;
+}
+.box
+{
+    height: 50vh;
+    width: 50vh;
+    border-radius: 30px;
+    background-color: white;
+    float: left;
+    margin: 30px;
+    box-shadow: 2px 4px 5px red;
+    
+}
+img
+{
+    float: right;
+    margin: 30px;
+}
+p
+{
+    text-align: justify;
+}
+.abdul
+{
+    height: 40vh;
+    width: 40vh;
+    
+}
